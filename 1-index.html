@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>annot-drift — what actually changed between GENCODE v44 and v47</title>
+<style>
+*{box-sizing:border-box}
+:root{--bg:#0e1116;--card:#161b22;--line:#232b36;--ink:#e8edf3;--dim:#93a1b1;--gold:#d4af37;--bad:#f85149;--ok:#3fb950;--warn:#d29922}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Arabic",Arial,sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:36px 22px 70px}
+h1{font-size:34px;margin:0;letter-spacing:-.6px} h1 span{color:var(--gold)}
+.sub{color:var(--dim);margin:10px 0 0;max-width:820px}
+.ar{font-family:"Noto Sans Arabic",Tahoma,Arial;direction:rtl;unicode-bidi:isolate;display:block;margin-top:8px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:14px;margin-top:26px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:16px}
+.card b{display:block;font-size:30px;letter-spacing:-1px} .card i{font-style:normal;color:var(--dim);font-size:13px}
+.card.bad b{color:var(--bad)} .card.ok b{color:var(--ok)} .card.gold b{color:var(--gold)}
+h2{font-size:13px;letter-spacing:1.6px;text-transform:uppercase;color:var(--dim);margin:34px 0 10px}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th,td{text-align:left;padding:7px 9px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--dim);font-weight:600}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12.5px}
+.note{color:var(--dim);font-size:13.5px;margin-top:10px}
+ul{margin:8px 0 0;padding-left:18px} li{margin:3px 0}
+a{color:#58a6ff;text-decoration:none}
+.hl{background:#1a1f27;border-left:3px solid var(--gold);padding:14px 16px;border-radius:0 10px 10px 0;margin-top:22px}
+</style></head><body><div class="wrap">
+<h1>annot<span>-</span>drift</h1>
+<p class="sub">What actually changed between two GENCODE releases, gene by gene, and why a plain diff of the two files gets the answer wrong.
+<span class="ar">إيه اللي اتغيّر فعلاً بين نسختين من GENCODE، جين جين، وليه المقارنة الساذجة بين الملفين بتطلع رقم غلط.</span></p>
+
+<div class="hl"><b>GENCODE v44 → v47.</b> Comparing full gene IDs says 11,975 genes were retired and 27,999 added. After stripping the version suffix, 10,756 of those are the same gene re-versioned: the real numbers are <b>1,219 retired</b> and <b>17,243 added</b>. Retirement is overstated by roughly 10×.</div>
+
+<div class="cards">
+  <div class="card bad"><b>11,975</b><i>retired, naive full-ID diff</i></div>
+  <div class="card ok"><b>1,219</b><i>retired, stable ID</i></div>
+  <div class="card gold"><b>10,756</b><i>same gene, new version</i></div>
+  <div class="card"><b>9,420</b><i>shared genes whose span moved</i></div>
+  <div class="card"><b>614</b><i>genes renamed</i></div>
+  <div class="card"><b>139</b><i>retired loci covered by a new gene</i></div>
+</div>
+
+<h2>Genes that moved</h2>
+<table><tr><th>Gene</th><th>Chr</th><th>v44</th><th>v47</th><th>Δ start / Δ end</th><th>Kind</th></tr><tr><td>ENSG00000290326</td><td>chr15</td><td>20,664,725-20,671,271</td><td>21,252,461-21,262,921</td><td>+587,736 / +591,650</td><td>reshaped</td></tr><tr><td>PTCHD1-AS</td><td>chrX</td><td>22,191,895-22,235,358</td><td>22,162,728-23,333,685</td><td>-29,167 / +1,098,327</td><td>extended</td></tr><tr><td>ENSG00000286215</td><td>chr6</td><td>126,304,223-127,213,609</td><td>126,602,356-126,603,649</td><td>+298,133 / -609,960</td><td>trimmed</td></tr><tr><td>ENSG00000230309</td><td>chr6</td><td>78,604,467-78,606,036</td><td>77,717,036-78,606,036</td><td>-887,431 / +0</td><td>extended</td></tr><tr><td>LSAMP</td><td>chr3</td><td>115,802,374-117,139,389</td><td>115,802,374-117,997,592</td><td>+0 / +858,203</td><td>extended</td></tr><tr><td>ENSG00000288902</td><td>chr2</td><td>219,947,834-220,035,193</td><td>219,940,680-220,870,826</td><td>-7,154 / +835,633</td><td>extended</td></tr><tr><td>LINC02715</td><td>chr11</td><td>109,741,625-109,823,893</td><td>109,225,572-110,088,184</td><td>-516,053 / +264,291</td><td>extended</td></tr><tr><td>DDHD1-DT</td><td>chr14</td><td>53,153,354-53,157,528</td><td>53,152,282-53,883,750</td><td>-1,072 / +726,222</td><td>extended</td></tr><tr><td>CAST</td><td>chr5</td><td>96,525,267-96,779,595</td><td>95,962,001-96,631,085</td><td>-563,266 / -148,510</td><td>reshaped</td></tr><tr><td>LINC01755</td><td>chr1</td><td>55,868,254-55,950,119</td><td>55,329,288-56,070,515</td><td>-538,966 / +120,396</td><td>extended</td></tr><tr><td>TESHL</td><td>chr2</td><td>216,859,948-216,871,643</td><td>216,694,404-217,336,120</td><td>-165,544 / +464,477</td><td>extended</td></tr><tr><td>LINC01725</td><td>chr1</td><td>83,575,776-83,861,053</td><td>82,989,545-83,861,130</td><td>-586,231 / +77</td><td>extended</td></tr></table>
+<p class="note">Span changes on 9,420 of the 61,481 genes present in both releases. A BED or GTF built from the old release still runs against the new one; it just describes different bases.</p>
+
+<h2>Genes that were renamed</h2>
+<table><tr><th>v44 name</th><th>v47 name</th><th>Biotype</th><th>Stable ID</th></tr><tr><td>ENSG00000280040</td><td>SNX7-DT</td><td>TEC</td><td>ENSG00000280040</td></tr><tr><td>ENSG00000280228</td><td>AMANZI</td><td>TEC</td><td>ENSG00000280228</td></tr><tr><td>ENSG00000176593</td><td>ZNF606-AS1</td><td>lncRNA</td><td>ENSG00000176593</td></tr><tr><td>LINC02904</td><td>LY6S-AS1</td><td>lncRNA</td><td>ENSG00000177335</td></tr><tr><td>C5orf64</td><td>LINC03122</td><td>lncRNA</td><td>ENSG00000178722</td></tr><tr><td>PP7080</td><td>SLC9A3-OT1</td><td>lncRNA</td><td>ENSG00000188242</td></tr><tr><td>ENSG00000197332</td><td>ZNF833P</td><td>lncRNA</td><td>ENSG00000197332</td></tr><tr><td>IRF1-AS1</td><td>CARINH</td><td>lncRNA</td><td>ENSG00000197536</td></tr><tr><td>HHLA3</td><td>ANKRD13C-DT</td><td>lncRNA</td><td>ENSG00000197568</td></tr><tr><td>ENSG00000197665</td><td>GRAPL-AS1</td><td>lncRNA</td><td>ENSG00000197665</td></tr><tr><td>ENSG00000197670</td><td>ZNF217-AS1</td><td>lncRNA</td><td>ENSG00000197670</td></tr><tr><td>ENSG00000205622</td><td>ETS2-AS1</td><td>lncRNA</td><td>ENSG00000205622</td></tr><tr><td>C21orf62-AS1</td><td>EPCIP-AS1</td><td>lncRNA</td><td>ENSG00000205930</td></tr><tr><td>ENSG00000205971</td><td>LNCRI</td><td>lncRNA</td><td>ENSG00000205971</td></tr></table>
+<p class="note">614 renamed in total. Any downstream table keyed on gene symbol breaks silently; the stable ID survives.</p>
+
+<h2>Retired loci that a new gene now covers</h2>
+<table><tr><th>Retired</th><th>New</th><th>Chr</th><th>Overlap</th></tr><tr><td>ENSG00000278626</td><td>ENSG00000310519</td><td>chr15</td><td>1.0</td></tr><tr><td>ENSG00000289636</td><td>ENSG00000305148</td><td>chr10</td><td>1.0</td></tr><tr><td>ENSG00000273374</td><td>ENSG00000296790</td><td>chr3</td><td>1.0</td></tr><tr><td>ENSG00000286439</td><td>ENSG00000296323</td><td>chr10</td><td>1.0</td></tr><tr><td>ENSG00000278923</td><td>ENSG00000293042</td><td>chr18</td><td>1.0</td></tr><tr><td>ENSG00000261720</td><td>ENSG00000292430</td><td>chr16</td><td>1.0</td></tr><tr><td>ENSG00000290004</td><td>ENSG00000294457</td><td>chr20</td><td>1.0</td></tr><tr><td>ENSG00000286815</td><td>ENSG00000293042</td><td>chr18</td><td>1.0</td></tr><tr><td>ENSG00000290828</td><td>ENSG00000305386</td><td>chr8</td><td>1.0</td></tr><tr><td>ENSG00000267643</td><td>ENSG00000293190</td><td>chr18</td><td>1.0</td></tr></table>
+<p class="note">139 cases where a gene retired and a new one covers at least half of its span: a merge, a re-model or a relocation, not a disappearance.</p>
+
+<h2>What retired, by biotype</h2>
+<table><tr><th>Biotype</th><th>Retired</th></tr><tr><td>lncRNA</td><td>1,165</td></tr><tr><td>TEC</td><td>27</td></tr><tr><td>pseudogene</td><td>15</td></tr><tr><td>protein_coding</td><td>3</td></tr><tr><td>unprocessed_pseudogene</td><td>3</td></tr><tr><td>transcribed_processed_pseudogene</td><td>2</td></tr></table>
+<p class="note">1,362 genes changed biotype. Retirements are almost entirely lncRNA: 1,165 of 1,219.</p>
+
+<h2>Method</h2>
+<ul>
+<li>Inputs: GENCODE basic annotation GTF, v44 and v47, human, from the EBI mirror. 1,998,531 and 2,225,578 lines parsed.</li>
+<li>Identity: the stable part of the gene ID, with the version suffix removed. Both numbers are reported: the naive full-ID diff and the version-aware one.</li>
+<li>Moves: same stable ID, different start or end. Classified shifted / extended / trimmed / reshaped.</li>
+<li>Merges: a retired gene whose span is at least 50% covered by a gene added in the new release, on the same chromosome.</li>
+<li>Everything here is computed from the two public GTFs. No patient data, no clinical claim.</li>
+</ul>
+
+<h2>What this does not do</h2>
+<ul>
+<li>It does not call a merge a merge: it reports a locus that a new gene now covers. The biological reading is yours.</li>
+<li>It compares gene spans and gene sets, not exon-level structure or transcript sequences. Transcript counts are reported, not analysed.</li>
+<li>Two releases only on this page. The command line tool takes any pair of GENCODE GTFs.</li>
+</ul>
+<p class="note">Sources: <a href="https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_44/gencode.v44.basic.annotation.gtf.gz">v44 GTF</a> · <a href="https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_47/gencode.v47.basic.annotation.gtf.gz">v47 GTF</a> · <a href="https://github.com/shenoudaemad/annot-drift">github.com/shenoudaemad/annot-drift</a></p>
+</div></body></html>

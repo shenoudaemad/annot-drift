@@ -1,0 +1,808 @@
+{
+ "files": {
+  "a": "v44.gtf.gz",
+  "b": "v47.gtf.gz"
+ },
+ "lines": [
+  1998531,
+  2225578
+ ],
+ "genes_a": 62700,
+ "genes_b": 78724,
+ "tx_a": 117688,
+ "tx_b": 158338,
+ "naive": {
+  "retired": 11975,
+  "added": 27999
+ },
+ "version_bumped": 10756,
+ "retired": 1219,
+ "added": 17243,
+ "identical": 52061,
+ "moved": 9420,
+ "renamed": 614,
+ "biotype_changed": 1362,
+ "merges": 139,
+ "tx_retired": 6392,
+ "tx_added": 47042,
+ "retired_by_type": [
+  [
+   "lncRNA",
+   1165
+  ],
+  [
+   "TEC",
+   27
+  ],
+  [
+   "pseudogene",
+   15
+  ],
+  [
+   "protein_coding",
+   3
+  ],
+  [
+   "unprocessed_pseudogene",
+   3
+  ],
+  [
+   "transcribed_processed_pseudogene",
+   2
+  ],
+  [
+   "transcribed_unitary_pseudogene",
+   2
+  ],
+  [
+   "misc_RNA",
+   1
+  ],
+  [
+   "processed_pseudogene",
+   1
+  ]
+ ],
+ "added_by_type": [
+  [
+   "lncRNA",
+   17209
+  ],
+  [
+   "protein_coding",
+   29
+  ],
+  [
+   "transcribed_processed_pseudogene",
+   3
+  ],
+  [
+   "transcribed_unprocessed_pseudogene",
+   1
+  ],
+  [
+   "TEC",
+   1
+  ]
+ ],
+ "moved_examples": [
+  {
+   "id": "ENSG00000290326",
+   "name": "ENSG00000290326",
+   "chr": "chr15",
+   "kind": "reshaped",
+   "old": [
+    20664725,
+    20671271
+   ],
+   "new": [
+    21252461,
+    21262921
+   ],
+   "d_start": 587736,
+   "d_end": 591650
+  },
+  {
+   "id": "ENSG00000233067",
+   "name": "PTCHD1-AS",
+   "chr": "chrX",
+   "kind": "extended",
+   "old": [
+    22191895,
+    22235358
+   ],
+   "new": [
+    22162728,
+    23333685
+   ],
+   "d_start": -29167,
+   "d_end": 1098327
+  },
+  {
+   "id": "ENSG00000286215",
+   "name": "ENSG00000286215",
+   "chr": "chr6",
+   "kind": "trimmed",
+   "old": [
+    126304223,
+    127213609
+   ],
+   "new": [
+    126602356,
+    126603649
+   ],
+   "d_start": 298133,
+   "d_end": -609960
+  },
+  {
+   "id": "ENSG00000230309",
+   "name": "ENSG00000230309",
+   "chr": "chr6",
+   "kind": "extended",
+   "old": [
+    78604467,
+    78606036
+   ],
+   "new": [
+    77717036,
+    78606036
+   ],
+   "d_start": -887431,
+   "d_end": 0
+  },
+  {
+   "id": "ENSG00000185565",
+   "name": "LSAMP",
+   "chr": "chr3",
+   "kind": "extended",
+   "old": [
+    115802374,
+    117139389
+   ],
+   "new": [
+    115802374,
+    117997592
+   ],
+   "d_start": 0,
+   "d_end": 858203
+  },
+  {
+   "id": "ENSG00000288902",
+   "name": "ENSG00000288902",
+   "chr": "chr2",
+   "kind": "extended",
+   "old": [
+    219947834,
+    220035193
+   ],
+   "new": [
+    219940680,
+    220870826
+   ],
+   "d_start": -7154,
+   "d_end": 835633
+  },
+  {
+   "id": "ENSG00000254659",
+   "name": "LINC02715",
+   "chr": "chr11",
+   "kind": "extended",
+   "old": [
+    109741625,
+    109823893
+   ],
+   "new": [
+    109225572,
+    110088184
+   ],
+   "d_start": -516053,
+   "d_end": 264291
+  },
+  {
+   "id": "ENSG00000258731",
+   "name": "DDHD1-DT",
+   "chr": "chr14",
+   "kind": "extended",
+   "old": [
+    53153354,
+    53157528
+   ],
+   "new": [
+    53152282,
+    53883750
+   ],
+   "d_start": -1072,
+   "d_end": 726222
+  },
+  {
+   "id": "ENSG00000153113",
+   "name": "CAST",
+   "chr": "chr5",
+   "kind": "reshaped",
+   "old": [
+    96525267,
+    96779595
+   ],
+   "new": [
+    95962001,
+    96631085
+   ],
+   "d_start": -563266,
+   "d_end": -148510
+  },
+  {
+   "id": "ENSG00000233079",
+   "name": "LINC01755",
+   "chr": "chr1",
+   "kind": "extended",
+   "old": [
+    55868254,
+    55950119
+   ],
+   "new": [
+    55329288,
+    56070515
+   ],
+   "d_start": -538966,
+   "d_end": 120396
+  },
+  {
+   "id": "ENSG00000223874",
+   "name": "TESHL",
+   "chr": "chr2",
+   "kind": "extended",
+   "old": [
+    216859948,
+    216871643
+   ],
+   "new": [
+    216694404,
+    217336120
+   ],
+   "d_start": -165544,
+   "d_end": 464477
+  },
+  {
+   "id": "ENSG00000233008",
+   "name": "LINC01725",
+   "chr": "chr1",
+   "kind": "extended",
+   "old": [
+    83575776,
+    83861053
+   ],
+   "new": [
+    82989545,
+    83861130
+   ],
+   "d_start": -586231,
+   "d_end": 77
+  }
+ ],
+ "renames": [
+  {
+   "id": "ENSG00000280040",
+   "old": "ENSG00000280040",
+   "new": "SNX7-DT",
+   "type": "TEC",
+   "chr": "chr1"
+  },
+  {
+   "id": "ENSG00000280228",
+   "old": "ENSG00000280228",
+   "new": "AMANZI",
+   "type": "TEC",
+   "chr": "chr2"
+  },
+  {
+   "id": "ENSG00000176593",
+   "old": "ENSG00000176593",
+   "new": "ZNF606-AS1",
+   "type": "lncRNA",
+   "chr": "chr19"
+  },
+  {
+   "id": "ENSG00000177335",
+   "old": "LINC02904",
+   "new": "LY6S-AS1",
+   "type": "lncRNA",
+   "chr": "chr8"
+  },
+  {
+   "id": "ENSG00000178722",
+   "old": "C5orf64",
+   "new": "LINC03122",
+   "type": "lncRNA",
+   "chr": "chr5"
+  },
+  {
+   "id": "ENSG00000188242",
+   "old": "PP7080",
+   "new": "SLC9A3-OT1",
+   "type": "lncRNA",
+   "chr": "chr5"
+  },
+  {
+   "id": "ENSG00000197332",
+   "old": "ENSG00000197332",
+   "new": "ZNF833P",
+   "type": "lncRNA",
+   "chr": "chr19"
+  },
+  {
+   "id": "ENSG00000197536",
+   "old": "IRF1-AS1",
+   "new": "CARINH",
+   "type": "lncRNA",
+   "chr": "chr5"
+  },
+  {
+   "id": "ENSG00000197568",
+   "old": "HHLA3",
+   "new": "ANKRD13C-DT",
+   "type": "lncRNA",
+   "chr": "chr1"
+  },
+  {
+   "id": "ENSG00000197665",
+   "old": "ENSG00000197665",
+   "new": "GRAPL-AS1",
+   "type": "lncRNA",
+   "chr": "chr17"
+  },
+  {
+   "id": "ENSG00000197670",
+   "old": "ENSG00000197670",
+   "new": "ZNF217-AS1",
+   "type": "lncRNA",
+   "chr": "chr20"
+  },
+  {
+   "id": "ENSG00000205622",
+   "old": "ENSG00000205622",
+   "new": "ETS2-AS1",
+   "type": "lncRNA",
+   "chr": "chr21"
+  },
+  {
+   "id": "ENSG00000205930",
+   "old": "C21orf62-AS1",
+   "new": "EPCIP-AS1",
+   "type": "lncRNA",
+   "chr": "chr21"
+  },
+  {
+   "id": "ENSG00000205971",
+   "old": "ENSG00000205971",
+   "new": "LNCRI",
+   "type": "lncRNA",
+   "chr": "chr7"
+  },
+  {
+   "id": "ENSG00000215014",
+   "old": "ENSG00000215014",
+   "new": "SSU72-AS1",
+   "type": "lncRNA",
+   "chr": "chr1"
+  },
+  {
+   "id": "ENSG00000223725",
+   "old": "ENSG00000223725",
+   "new": "MYOSLID-AS1",
+   "type": "lncRNA",
+   "chr": "chr2"
+  },
+  {
+   "id": "ENSG00000223874",
+   "old": "LINC01921",
+   "new": "TESHL",
+   "type": "lncRNA",
+   "chr": "chr2"
+  },
+  {
+   "id": "ENSG00000223991",
+   "old": "ENSG00000223991",
+   "new": "TANAR",
+   "type": "lncRNA",
+   "chr": "chr2"
+  },
+  {
+   "id": "ENSG00000224149",
+   "old": "ENSG00000224149",
+   "new": "LHX8-AS1",
+   "type": "lncRNA",
+   "chr": "chr1"
+  },
+  {
+   "id": "ENSG00000224516",
+   "old": "ENSG00000224516",
+   "new": "ECEL1P2",
+   "type": "lncRNA",
+   "chr": "chr2"
+  },
+  {
+   "id": "ENSG00000224675",
+   "old": "ENSG00000224675",
+   "new": "GALNT13-AS1",
+   "type": "lncRNA",
+   "chr": "chr2"
+  },
+  {
+   "id": "ENSG00000224854",
+   "old": "CDKN2A-DT",
+   "new": "CDKN2A-AS1",
+   "type": "lncRNA",
+   "chr": "chr9"
+  },
+  {
+   "id": "ENSG00000224888",
+   "old": "ENSG00000224888",
+   "new": "HSALR1",
+   "type": "lncRNA",
+   "chr": "chr16"
+  },
+  {
+   "id": "ENSG00000225216",
+   "old": "ENSG00000225216",
+   "new": "NRP2-AS1",
+   "type": "lncRNA",
+   "chr": "chr2"
+  },
+  {
+   "id": "ENSG00000225316",
+   "old": "LINC00350",
+   "new": "TPTE2-AS1",
+   "type": "lncRNA",
+   "chr": "chr13"
+  },
+  {
+   "id": "ENSG00000226088",
+   "old": "HHLA3-AS1",
+   "new": "LINC03102",
+   "type": "lncRNA",
+   "chr": "chr1"
+  },
+  {
+   "id": "ENSG00000226644",
+   "old": "ENSG00000226644",
+   "new": "LINC03086",
+   "type": "lncRNA",
+   "chr": "chr20"
+  },
+  {
+   "id": "ENSG00000226862",
+   "old": "ENSG00000226862",
+   "new": "SYT2-AS1",
+   "type": "lncRNA",
+   "chr": "chr1"
+  },
+  {
+   "id": "ENSG00000228274",
+   "old": "ENSG00000228274",
+   "new": "TOMM22-DT",
+   "type": "lncRNA",
+   "chr": "chr22"
+  },
+  {
+   "id": "ENSG00000228318",
+   "old": "ENSG00000228318",
+   "new": "MX1-AS1",
+   "type": "lncRNA",
+   "chr": "chr21"
+  },
+  {
+   "id": "ENSG00000228426",
+   "old": "ENSG00000228426",
+   "new": "ZNF32-AS3",
+   "type": "lncRNA",
+   "chr": "chr10"
+  },
+  {
+   "id": "ENSG00000228549",
+   "old": "ENSG00000228549",
+   "new": "LINC03126",
+   "type": "lncRNA",
+   "chr": "chr1"
+  },
+  {
+   "id": "ENSG00000228592",
+   "old": "D21S2088E",
+   "new": "ENSG00000228592",
+   "type": "lncRNA",
+   "chr": "chr21"
+  },
+  {
+   "id": "ENSG00000228999",
+   "old": "ENSG00000228999",
+   "new": "LINC01830",
+   "type": "lncRNA",
+   "chr": "chr2"
+  },
+  {
+   "id": "ENSG00000230387",
+   "old": "ENSG00000230387",
+   "new": "LINC03125",
+   "type": "lncRNA",
+   "chr": "chr20"
+  },
+  {
+   "id": "ENSG00000230392",
+   "old": "ENSG00000230392",
+   "new": "LINC03098",
+   "type": "lncRNA",
+   "chr": "chrX"
+  },
+  {
+   "id": "ENSG00000230955",
+   "old": "ENSG00000230955",
+   "new": "INPP5B-AS1",
+   "type": "lncRNA",
+   "chr": "chr1"
+  },
+  {
+   "id": "ENSG00000231653",
+   "old": "ENSG00000231653",
+   "new": "LINC03097",
+   "type": "lncRNA",
+   "chr": "chr2"
+  },
+  {
+   "id": "ENSG00000231683",
+   "old": "ENSG00000231683",
+   "new": "KILH",
+   "type": "lncRNA",
+   "chr": "chr6"
+  },
+  {
+   "id": "ENSG00000231918",
+   "old": "ENSG00000231918",
+   "new": "NRXN1-DT",
+   "type": "lncRNA",
+   "chr": "chr2"
+  }
+ ],
+ "biotype_changes": [
+  {
+   "id": "ENSG00000234020",
+   "name": "CHIAP3",
+   "old": "unprocessed_pseudogene",
+   "new": "transcribed_unprocessed_pseudogene"
+  },
+  {
+   "id": "ENSG00000232039",
+   "name": "DEFT1P2",
+   "old": "unprocessed_pseudogene",
+   "new": "transcribed_unprocessed_pseudogene"
+  },
+  {
+   "id": "ENSG00000214745",
+   "name": "GOT2P6",
+   "old": "processed_pseudogene",
+   "new": "transcribed_processed_pseudogene"
+  },
+  {
+   "id": "ENSG00000220517",
+   "name": "ASS1P1",
+   "old": "processed_pseudogene",
+   "new": "transcribed_processed_pseudogene"
+  },
+  {
+   "id": "ENSG00000243648",
+   "name": "ENSG00000243648",
+   "old": "processed_pseudogene",
+   "new": "transcribed_processed_pseudogene"
+  },
+  {
+   "id": "ENSG00000263725",
+   "name": "FTLP13",
+   "old": "processed_pseudogene",
+   "new": "transcribed_processed_pseudogene"
+  },
+  {
+   "id": "ENSG00000271356",
+   "name": "USP21P2",
+   "old": "processed_pseudogene",
+   "new": "transcribed_processed_pseudogene"
+  },
+  {
+   "id": "ENSG00000256331",
+   "name": "NIFKP3",
+   "old": "processed_pseudogene",
+   "new": "transcribed_processed_pseudogene"
+  },
+  {
+   "id": "ENSG00000163612",
+   "name": "FAM86KP",
+   "old": "unprocessed_pseudogene",
+   "new": "transcribed_unprocessed_pseudogene"
+  },
+  {
+   "id": "ENSG00000260431",
+   "name": "VPS51P1",
+   "old": "processed_pseudogene",
+   "new": "transcribed_processed_pseudogene"
+  },
+  {
+   "id": "ENSG00000253923",
+   "name": "ENSG00000253923",
+   "old": "processed_pseudogene",
+   "new": "transcribed_processed_pseudogene"
+  },
+  {
+   "id": "ENSG00000276963",
+   "name": "ENSG00000276963",
+   "old": "unprocessed_pseudogene",
+   "new": "transcribed_unprocessed_pseudogene"
+  },
+  {
+   "id": "ENSG00000230869",
+   "name": "AGAP10P",
+   "old": "unprocessed_pseudogene",
+   "new": "transcribed_unprocessed_pseudogene"
+  },
+  {
+   "id": "ENSG00000278292",
+   "name": "RFPL4AP6",
+   "old": "unprocessed_pseudogene",
+   "new": "transcribed_unprocessed_pseudogene"
+  },
+  {
+   "id": "ENSG00000284731",
+   "name": "ENSG00000284731",
+   "old": "unprocessed_pseudogene",
+   "new": "transcribed_unprocessed_pseudogene"
+  },
+  {
+   "id": "ENSG00000228175",
+   "name": "GEMIN8P4",
+   "old": "processed_pseudogene",
+   "new": "transcribed_processed_pseudogene"
+  },
+  {
+   "id": "ENSG00000281909",
+   "name": "HERC2P7",
+   "old": "unprocessed_pseudogene",
+   "new": "transcribed_unprocessed_pseudogene"
+  },
+  {
+   "id": "ENSG00000224151",
+   "name": "USP9YP28",
+   "old": "unprocessed_pseudogene",
+   "new": "transcribed_unprocessed_pseudogene"
+  },
+  {
+   "id": "ENSG00000276960",
+   "name": "ENSG00000276960",
+   "old": "unprocessed_pseudogene",
+   "new": "transcribed_unprocessed_pseudogene"
+  },
+  {
+   "id": "ENSG00000259683",
+   "name": "ENSG00000259683",
+   "old": "unprocessed_pseudogene",
+   "new": "transcribed_unprocessed_pseudogene"
+  }
+ ],
+ "merge_examples": [
+  {
+   "retired": "ENSG00000278626",
+   "retired_name": "ENSG00000278626",
+   "retired_type": "lncRNA",
+   "added": "ENSG00000310519",
+   "added_name": "ENSG00000310519",
+   "added_type": "lncRNA",
+   "chr": "chr15",
+   "overlap_frac": 1.0
+  },
+  {
+   "retired": "ENSG00000289636",
+   "retired_name": "ENSG00000289636",
+   "retired_type": "lncRNA",
+   "added": "ENSG00000305148",
+   "added_name": "ENSG00000305148",
+   "added_type": "lncRNA",
+   "chr": "chr10",
+   "overlap_frac": 1.0
+  },
+  {
+   "retired": "ENSG00000273374",
+   "retired_name": "ENSG00000273374",
+   "retired_type": "lncRNA",
+   "added": "ENSG00000296790",
+   "added_name": "ENSG00000296790",
+   "added_type": "lncRNA",
+   "chr": "chr3",
+   "overlap_frac": 1.0
+  },
+  {
+   "retired": "ENSG00000286439",
+   "retired_name": "ENSG00000286439",
+   "retired_type": "lncRNA",
+   "added": "ENSG00000296323",
+   "added_name": "ENSG00000296323",
+   "added_type": "lncRNA",
+   "chr": "chr10",
+   "overlap_frac": 1.0
+  },
+  {
+   "retired": "ENSG00000278923",
+   "retired_name": "ENSG00000278923",
+   "retired_type": "lncRNA",
+   "added": "ENSG00000293042",
+   "added_name": "ENSG00000293042",
+   "added_type": "lncRNA",
+   "chr": "chr18",
+   "overlap_frac": 1.0
+  },
+  {
+   "retired": "ENSG00000261720",
+   "retired_name": "ENSG00000261720",
+   "retired_type": "lncRNA",
+   "added": "ENSG00000292430",
+   "added_name": "ENSG00000292430",
+   "added_type": "lncRNA",
+   "chr": "chr16",
+   "overlap_frac": 1.0
+  },
+  {
+   "retired": "ENSG00000290004",
+   "retired_name": "ENSG00000290004",
+   "retired_type": "lncRNA",
+   "added": "ENSG00000294457",
+   "added_name": "ENSG00000294457",
+   "added_type": "lncRNA",
+   "chr": "chr20",
+   "overlap_frac": 1.0
+  },
+  {
+   "retired": "ENSG00000286815",
+   "retired_name": "ENSG00000286815",
+   "retired_type": "lncRNA",
+   "added": "ENSG00000293042",
+   "added_name": "ENSG00000293042",
+   "added_type": "lncRNA",
+   "chr": "chr18",
+   "overlap_frac": 1.0
+  },
+  {
+   "retired": "ENSG00000290828",
+   "retired_name": "ENSG00000290828",
+   "retired_type": "lncRNA",
+   "added": "ENSG00000305386",
+   "added_name": "ENSG00000305386",
+   "added_type": "lncRNA",
+   "chr": "chr8",
+   "overlap_frac": 1.0
+  },
+  {
+   "retired": "ENSG00000267643",
+   "retired_name": "ENSG00000267643",
+   "retired_type": "lncRNA",
+   "added": "ENSG00000293190",
+   "added_name": "ENSG00000293190",
+   "added_type": "lncRNA",
+   "chr": "chr18",
+   "overlap_frac": 1.0
+  },
+  {
+   "retired": "ENSG00000290038",
+   "retired_name": "ENSG00000290038",
+   "retired_type": "lncRNA",
+   "added": "ENSG00000294455",
+   "added_name": "ENSG00000294455",
+   "added_type": "lncRNA",
+   "chr": "chr16",
+   "overlap_frac": 1.0
+  },
+  {
+   "retired": "ENSG00000232749",
+   "retired_name": "ENSG00000232749",
+   "retired_type": "lncRNA",
+   "added": "ENSG00000295597",
+   "added_name": "ENSG00000295597",
+   "added_type": "lncRNA",
+   "chr": "chr9",
+   "overlap_frac": 1.0
+  }
+ ]
+}
